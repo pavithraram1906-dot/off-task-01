@@ -1,0 +1,19 @@
+body{
+    background-image: url(calci-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}  
+button{
+    
+    color: white;
+    background-color: brown;
+    height: 60px;
+    width: 80px;
+    font-size: larger;
+    justify-content: center;
+    align-items: center ;
+    display: flex;
+}
